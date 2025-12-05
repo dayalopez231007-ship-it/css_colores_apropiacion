@@ -1,0 +1,151 @@
+/* Reset */
+* { box-sizing: border-box; }
+html, body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.encabezado {
+    width: 100%;
+    height: 250px;
+    position: relative;
+    background-image: url(./recursos/header.jpg);
+    background-size: cover;      /* CORRECCIÓN */
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 32px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 1;
+}
+
+.encabezado h1 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* CAJAS */
+.caja {
+    width: 200px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 10px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    padding: 8px;
+}
+
+/* Colores */
+.hex        { background-color: #F8A5C2; color:#222; }
+.nombre     { background-color: pink; color:#222; }
+.rgb        { background-color: rgb(245, 183, 239); color:#222; }
+.rgba       { background-color: rgba(255, 105, 180, 0.6); }
+.porcentaje { background-color: rgb(95%, 75%, 85%); }
+
+/* ===== GRADIENTES ===== */
+
+/* 1. Gradiente lineal horizontal:
+   Va de izquierda → derecha, creando una transición suave entre tonos rosados. */
+.gradiente-horizontal {
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+}
+
+/* 2. Gradiente lineal en ángulo (45°):
+    El color se mueve en diagonal (de esquina superior izquierda a inferior derecha),
+   dando una sensación de movimiento más dinámico. */
+.gradiente-angulo {
+    background: linear-gradient(45deg, #a18cd1, #fbc2eb);
+}
+
+/* 3. Gradiente radial:
+    Los colores salen desde el centro hacia afuera, generando un efecto circular
+   parecido a un brillo o punto de luz. */
+.gradiente-radial {
+    background: radial-gradient(circle, #f6d365, #fda085);
+}
+
+/* Fondo del body */
+body {
+    background-image: url(./recursos/164015-azul-morado-violeta-agua-aqua-2250x4873.png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;
+}
+
+/* CSS - Mini banner promocional */
+
+/* Contenedor del banner:
+    - Usamos múltiples fondos: primero la imagen decorativa (arriba),
+    luego el gradiente lineal (debajo).
+    - La imagen decorativa se posiciona a la derecha
+*/
+.mini-banner {
+  /* dimensiones y espaciado */
+    width: 100%;
+    max-width: 520px;        /* tamaño de "mini" banner */
+    margin: 16px auto;       /* centrado horizontal */
+    border-radius: 12px;
+    overflow: hidden;        /* recorta la imagen redondeada */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+
+/* fondos: PRIMER elemento = imagen decorativa (arriba),
+     SEGUNDO elemento = gradiente lineal (debajo) */
+    background-image:
+    url(./recursos/photo-1575318080244-dd217d9db1e2\ \(1\).jpeg), /* imagen decorativa pequeña */
+    linear-gradient(90deg, rgba(246, 143, 196, 1) 0%, rgba(255, 199, 215, 1) 50%, rgba(255, 238, 245, 1) 100%);
+    background-repeat: no-repeat, no-repeat;
+  /* background-position — primero para la imagen, segundo para el gradiente */
+    background-position: right 18px center, center;
+  /* background-size — tamaño de la imagen decorativa, el gradiente usa cover implícito */
+    background-size: 56px auto, cover;
+
+  /* pequeño padding interno para el texto */
+    padding: 18px 24px;
+    box-sizing: border-box;
+    color: #ffffff; /* texto en blanco para contraste */
+}
+
+/* Contenido: colocamos el texto en bloque y con buena legibilidad */
+.banner-content h2 {
+    margin: 0 0 6px 0;
+    font-size: 20px;
+    line-height: 1.1;
+    font-weight: 800;
+    /* sombra sutil para mejorar legibilidad sobre degradados claros */
+    text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+}
+
+.banner-content p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.95;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.18);
+}
+
